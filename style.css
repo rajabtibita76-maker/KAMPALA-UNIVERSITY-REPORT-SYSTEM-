@@ -1,0 +1,219 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f5f4;
+    color: #263238;
+}
+
+.header {
+    background: #145a32;
+    color: white;
+    text-align: center;
+    padding: 25px 10px;
+}
+
+.header h1 {
+    margin-bottom: 8px;
+}
+
+.navbar {
+    background: #1e8449;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 12px;
+}
+
+.navbar button {
+    background: white;
+    color: #145a32;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.navbar button:hover {
+    background: #d5f5e3;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 25px auto;
+    padding: 15px;
+}
+
+.section {
+    display: none;
+}
+
+.section.active {
+    display: block;
+}
+
+.section h2 {
+    margin-bottom: 20px;
+    color: #145a32;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 18px;
+    margin-bottom: 30px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    border-left: 5px solid #1e8449;
+}
+
+.card h3 {
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.card p {
+    font-size: 25px;
+    font-weight: bold;
+    color: #1e8449;
+}
+
+form {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    min-width: 150px;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+form button {
+    background: #1e8449;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background: #145a32;
+}
+
+#inventorySearch {
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+.table-wrap {
+    overflow-x: auto;
+    background: white;
+    border-radius: 8px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 450px;
+}
+
+th, td {
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background: #d5f5e3;
+    color: #145a32;
+}
+
+tr:hover {
+    background: #f7faf8;
+}
+
+.action-btn {
+    border: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    margin: 2px;
+    color: gold;
+}
+
+.delete-btn {
+    background: #c0392b;
+}
+
+.complete-btn {
+    background: #1e8449;
+}
+
+.status {
+    font-weight: bold;
+    color: #d68910;
+}
+
+.low-stock {
+    background: #fdebd0;
+    padding: 12px;
+    margin: 8px 0;
+    border-left: 4px solid #e67e22;
+    border-radius: 5px;
+}
+
+footer {
+    text-align: center;
+    background: #145a32;
+    color: gold;
+    padding: 18px;
+    margin-top: 40px;
+}
+
+@media(max-width: 600px) {
+    .navbar {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .navbar button {
+        width: 100%;
+    }
+
+    .container {
+        padding: 10px;
+    }
+
+    form {
+        flex-direction: column;
+    }
+
+    input, form button {
+        width: 100%;
+    }
+}
+
+
