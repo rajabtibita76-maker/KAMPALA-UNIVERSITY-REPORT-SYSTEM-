@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kampala University Report Management</title>
+
+    <link rel="stylesheet" href="University.css">
+</head>
+
+<body>
+
+<header>
+    <h1>KAMPALA UNIVERSITY</h1>
+    <p>Student Report Management System</p>
+</header>
+
+<nav>
+    <button onclick="showSection('dashboard')">Dashboard</button>
+    <button onclick="showSection('register')">Register Student</button>
+    <button onclick="showSection('reports')">Student Reports</button>
+</nav>
+
+<main>
+
+    <!-- Dashboard -->
+    <section id="dashboard" class="section">
+        <h2>Dashboard</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Total Students</h3>
+                <p id="totalStudents">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Reports</h3>
+                <p id="totalReports">0</p>
+            </div>
+        </div>
+
+        <h3>Welcome to Kampala University</h3>
+        <p>
+            This system helps organize student registration,
+            examination marks, academic reports and performance.
+        </p>
+    </section>
+
+    <!-- Student Registration -->
+    <section id="register" class="section hidden">
+
+        <h2>Register Student</h2>
+
+        <form id="studentForm">
+
+            <label>Student Name</label>
+            <input type="text" id="studentName"
+                   placeholder="Enter student name" required>
+
+            <label>Student Number</label>
+            <input type="text" id="studentNumber"
+                   placeholder="Enter student number" required>
+
+            <label>Course</label>
+            <input type="text" id="course"
+                   placeholder="Enter course name" required>
+
+            <label>Academic Year</label>
+            <select id="year" required>
+                <option value="">Select Year</option>
+                <option>Year One</option>
+                <option>Year Two</option>
+                <option>Year Three</option>
+                <option>Year Four</option>
+            </select>
+
+            <label>Semester</label>
+            <select id="semester" required>
+                <option value="">Select Semester</option>
+                <option>Semester One</option>
+                <option>Semester Two</option>
+                <option>Semester Three</option>
+            </select>
+
+            <h3>Subject Marks</h3>
+
+            <label>Subject One</label>
+            <input type="text" id="subject1"
+                   placeholder="Subject name" required>
+
+            <input type="number" id="mark1"
+                   placeholder="Marks out of 100"
+                   min="0" max="100" required>
+
+            <label>Subject Two</label>
+            <input type="text" id="subject2"
+                   placeholder="Subject name" required>
+
+            <input type="number" id="mark2"
+                   placeholder="Marks out of 100"
+                   min="0" max="100" required>
+
+            <label>Subject Three</label>
+            <input type="text" id="subject3"
+                   placeholder="Subject name" required>
+
+            <input type="number" id="mark3"
+                   placeholder="Marks out of 100"
+                   min="0" max="100" required>
+
+            <button type="submit">Save Student Report</button>
+
+        </form>
+
+    </section>
+
+    <!-- Reports -->
+    <section id="reports" class="section hidden">
+
+        <h2>Student Reports</h2>
+
+        <input type="text"
+               id="search"
+               placeholder="Search student by name or number"
+               oninput="displayStudents()">
+
+        <div class="table-container">
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Student Number</th>
+                        <th>Course</th>
+                        <th>Year</th>
+                        <th>Semester</th>
+                        <th>Average</th>
+                        <th>Grade</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody id="studentTable"></tbody>
+
+            </table>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>Kampala University | Student Report Management System</p>
+    <p>By Tibita Arajab</p>
+</footer>
+
+<script src="University.js"></script>
+
+</body>
+</html>
+
